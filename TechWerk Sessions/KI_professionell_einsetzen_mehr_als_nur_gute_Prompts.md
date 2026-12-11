@@ -33,6 +33,61 @@ In dieser **TechWerk Session** betrachten wir das professionelle Arbeiten mit KI
 - **Erleben:** Wie KI bei der Analyse von Log-Dateien, der Fehlersuche, der Erstellung von PowerShell- und Bash-Skripten sowie der technischen Dokumentation unterstützt und wie Ergebnisse in einer Testumgebung überprüft werden können.
 - **Weiterentwickeln:** Wie wiederverwendbare Prompt-Vorlagen, individuelle KI-Assistenten und mehrstufige Workflows entstehen, welche Risiken durch Prompt Injection bestehen und wie sich Qualitätskontrollen und menschliche Freigaben integrieren lassen.
 
+## Agenda
+
+**13.00–16.00 Uhr (3 Stunden inklusive Pause)**
+
+### 13.00–13.20 Uhr (20 Minuten) – KI-Modelle gezielt auswählen und verstehen
+
+- Unterschiede zwischen KI-Werkzeugen und KI-Modellen.
+- Sprachmodelle, Reasoning-Modelle und multimodale Modelle.
+- Tokens, Kontextfenster und ein Überblick über Modellparameter.
+- Qualität, Geschwindigkeit, Kosten und Datenschutz als Entscheidungskriterien.
+
+### 13.20–14.00 Uhr (40 Minuten) – Prompt Engineering auf professionellem Niveau
+
+- Zero-Shot- und Few-Shot-Prompting.
+- Systemanweisungen, Benutzeranweisungen und Rollen.
+- Komplexe Aufgaben in überschaubare Teilschritte zerlegen.
+- Prompt Chaining und iterative Verbesserung.
+- Strukturierte Ausgaben mit Markdown und JSON.
+- Prompts mit definierten Qualitäts- und Bewertungskriterien erstellen.
+
+### 14.00–14.25 Uhr (25 Minuten) – Context Engineering – der richtige Kontext macht den Unterschied
+
+- Welche Informationen benötigt ein KI-Modell für eine gute Antwort?
+- Dokumente, Referenzinformationen und technische Vorgaben bereitstellen.
+- Kontext gezielt strukturieren und unnötige Informationen vermeiden.
+- Eigene Wissensquellen und ein Überblick über Retrieval-Augmented Generation (RAG).
+- Live-Demonstration: Dieselbe Aufgabe mit unterschiedlichem Kontext.
+
+### 14.25–14.35 Uhr (10 Minuten) – Kurze Pause
+
+### 14.35–15.15 Uhr (40 Minuten) – KI als technischer Assistent im IT-Alltag
+
+- PowerShell- und Bash-Skripte erstellen, verstehen und überprüfen.
+- Fehlermeldungen und Log-Dateien analysieren.
+- Technische Probleme systematisch untersuchen.
+- Konfigurationen und Architekturentscheidungen beurteilen.
+- Technische Dokumentationen und Betriebshandbücher erstellen.
+- KI-generierten Code in einer Testumgebung überprüfen.
+
+### 15.15–15.45 Uhr (30 Minuten) – Vom einzelnen Prompt zum professionellen KI-Workflow
+
+- Wiederverwendbare Prompt-Templates entwickeln.
+- Individuelle KI-Assistenten konfigurieren.
+- Mehrstufige Arbeitsabläufe mit KI gestalten.
+- Ergebnisse systematisch validieren und vergleichen.
+- Prompt Injection und sicherheitsrelevante Risiken im Überblick verstehen.
+- Menschliche Kontrolle und Freigaben sinnvoll integrieren.
+
+### 15.45–16.00 Uhr (15 Minuten) – Ihr professioneller KI-Werkzeugkoffer
+
+- Die wichtigsten Methoden zusammenfassen und Empfehlungen für den technischen Arbeitsalltag besprechen.
+- Offene Fragen klären und Erfahrungen austauschen.
+
+*Die zeitliche Einteilung dient als Orientierung. Je nach Fragen und fachlichem Austausch können einzelne Schwerpunkte angepasst werden.*
+
 ## Für wen ist die Session gedacht?
 
 Für **System Engineers, IT-Administratoren, Consultants, Entwickler, IT-Verantwortliche** und technisch versierte Anwender, die KI gezielter in ihre beruflichen Aufgaben integrieren möchten.

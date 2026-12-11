@@ -33,6 +33,58 @@ In dieser **TechWerk Session** zeigen wir anhand konkreter Beispiele, wie sich K
 - **Erleben:** Wie sich E-Mails, Zusammenfassungen, Sitzungsprotokolle und weitere alltägliche Aufgaben mit KI bearbeiten und wiederverwendbaren Prompt-Vorlagen vereinfachen lassen.
 - **Hinterfragen:** Wie Sie KI-Ergebnisse überprüfen, vertrauliche Daten schützen und eigene Fragen und Erfahrungen gemeinsam diskutieren.
 
+## Agenda
+
+**13.00–16.00 Uhr (3 Stunden inklusive Pause)**
+
+### 13.00–13.20 Uhr (20 Minuten) – KI verstehen – was steckt eigentlich dahinter?
+
+- Was sind generative KI und Large Language Models (LLMs)?
+- Welche unterschiedlichen Arten von KI-Werkzeugen gibt es?
+- Was kann KI leisten und wo liegen ihre Grenzen?
+- Warum klingt eine KI-Antwort manchmal überzeugend, obwohl sie falsch ist?
+
+### 13.20–13.50 Uhr (30 Minuten) – Das richtige KI-Werkzeug für die richtige Aufgabe
+
+- ChatGPT, Microsoft Copilot, Claude, Gemini und weitere Alternativen.
+- KI-Werkzeuge für Texte, Recherche und Dokumente.
+- KI-Werkzeuge für Bilder, Präsentationen, Audio und Videos.
+- Entscheidungskriterien für die Auswahl eines passenden Werkzeugs.
+- Live-Vergleich ausgewählter KI-Werkzeuge anhand derselben Aufgabe.
+
+### 13.50–14.25 Uhr (35 Minuten) – Die Kunst der richtigen Fragestellung
+
+- Was ist ein Prompt und weshalb ist seine Qualität wichtig?
+- Die sechs Bausteine eines guten Prompts: Rolle, Aufgabe, Kontext, Anforderungen, Beispiele und Ausgabeformat.
+- Von einer einfachen Frage zu einer strukturierten Anweisung.
+- Live-Demonstration: Schlechte und gute Prompts im Vergleich.
+
+### 14.25–14.35 Uhr (10 Minuten) – Kurze Pause
+
+### 14.35–15.15 Uhr (40 Minuten) – KI im Arbeitsalltag – von der Theorie zur Praxis
+
+- E-Mails professionell formulieren und beantworten.
+- Dokumente analysieren und zusammenfassen.
+- Sitzungen vorbereiten und Protokolle strukturieren.
+- Ideen, Konzepte und Präsentationen entwickeln.
+- Informationen recherchieren und unterschiedliche Ergebnisse vergleichen.
+- Wiederkehrende Aufgaben mit Prompt-Vorlagen vereinfachen.
+
+### 15.15–15.45 Uhr (30 Minuten) – KI verantwortungsvoll und sicher einsetzen
+
+- Welche Informationen gehören nicht in einen KI-Chat?
+- Datenschutz, vertrauliche Kundendaten und Geschäftsgeheimnisse.
+- Unterschiede zwischen privaten und geschäftlichen KI-Angeboten.
+- Halluzinationen, Quellen und Überprüfung von Ergebnissen.
+- Urheberrecht und menschliche Verantwortung.
+
+### 15.45–16.00 Uhr (15 Minuten) – Ihr persönlicher KI-Werkzeugkoffer
+
+- Die wichtigsten Erkenntnisse gemeinsam zusammenfassen.
+- Hilfreiche Prompt-Vorlagen betrachten und offene Fragen klären.
+
+*Die zeitliche Einteilung dient als Orientierung. Je nach Fragen und fachlichem Austausch können einzelne Schwerpunkte angepasst werden.*
+
 ## Für wen ist die Session gedacht?
 
 Für **Mitarbeitende aller Unternehmensbereiche, Führungskräfte, Selbstständige** und alle, die KI im Berufsalltag gezielt und verantwortungsvoll einsetzen möchten.
